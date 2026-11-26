@@ -10,17 +10,15 @@ A personal **i3wm** configuration with Kitty, Rofi, Polybar, Picom, Dunst and Py
   <img src="https://img.shields.io/badge/license-personal-lightgrey?style=for-the-badge" alt="Personal config">
 </p>
 
-## Preview
+## Screenshots
 
-Add three real screenshots to `assets/screenshots/` using these filenames:
-
-| Desktop | Rofi | Windows |
-|:---:|:---:|:---:|
-| `desktop.png` | `rofi.png` | `windows.png` |
 <p align="center">
   <img src="assets/screenshots/desktop.png" width="32%" alt="i3 desktop">
-  <img src="assets/screenshots/rofi.png" width="32%" alt="Rofi launcher">
-  <img src="assets/screenshots/windows.png" width="32%" alt="Window layout">
+  <img src="assets/screenshots/rofi.png" width="32%" alt="Rofi application launcher">
+  <img src="assets/screenshots/windows.png" width="32%" alt="i3 window layout">
+</p>
+<p align="center">
+  <sub>Desktop&nbsp;&nbsp;·&nbsp;&nbsp;Rofi launcher&nbsp;&nbsp;·&nbsp;&nbsp;Window layout</sub>
 </p>
 
 ## What's included
