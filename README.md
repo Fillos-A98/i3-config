@@ -17,14 +17,11 @@ Add three real screenshots to `assets/screenshots/` using these filenames:
 | Desktop | Rofi | Windows |
 |:---:|:---:|:---:|
 | `desktop.png` | `rofi.png` | `windows.png` |
-
-<!-- Add screenshots here once the images have been committed:
 <p align="center">
   <img src="assets/screenshots/desktop.png" width="32%" alt="i3 desktop">
   <img src="assets/screenshots/rofi.png" width="32%" alt="Rofi launcher">
   <img src="assets/screenshots/windows.png" width="32%" alt="Window layout">
 </p>
--->
 
 ## What's included
 
