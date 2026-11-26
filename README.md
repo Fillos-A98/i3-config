@@ -13,11 +13,21 @@ A personal **i3wm** configuration with Kitty, Rofi, Polybar, Picom, Dunst and Py
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshots/desktop.png" width="32%" alt="i3 desktop">
-  <img src="assets/screenshots/rofi.png" width="32%" alt="Rofi application launcher">
-  <img src="assets/screenshots/windows.png" width="32%" alt="i3 window layout">
+  <strong>Desktop</strong><br>
+  <img src="assets/screenshots/desktop.png" width="75%" alt="i3 desktop">
+  <br><br>
 </p>
 <p align="center">
+  <strong>Rofi launcher</strong><br>
+  <img src="assets/screenshots/rofi.png" width="75%" alt="Rofi launcher">
+  <br><br>
+</p>
+<p align="center">
+  <strong>Window layout</strong><br>
+  <img src="assets/screenshots/windows.png" width="75%" alt="Window layout">
+</p>
+
+<p align="">
   <sub>Desktop&nbsp;&nbsp;·&nbsp;&nbsp;Rofi launcher&nbsp;&nbsp;·&nbsp;&nbsp;Window layout</sub>
 </p>
 
